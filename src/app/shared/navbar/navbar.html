@@ -1,0 +1,43 @@
+<nav>
+
+  <a
+    routerLink="/cataleg"
+    routerLinkActive="activa"
+  >
+    Catàleg
+  </a>
+
+  <a
+    routerLink="/cerca"
+    routerLinkActive="activa"
+  >
+    Cerca
+  </a>
+
+  <a
+    routerLink="/preferits"
+    routerLinkActive="activa"
+  >
+    Preferits
+  </a>
+
+  <a
+    routerLink="/login"
+    routerLinkActive="activa"
+  >
+    Login
+  </a>
+
+  <span *ngIf="authService.obtenirUsuari() | async as usuari">
+
+    Hola {{ usuari.nom }}
+
+    <button (click)="logout()">
+
+      Logout
+
+    </button>
+
+  </span>
+
+</nav>

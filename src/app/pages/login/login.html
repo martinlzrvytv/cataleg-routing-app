@@ -1,0 +1,45 @@
+<h1>Login</h1>
+
+<form (ngSubmit)="iniciarSessio()">
+
+  <div>
+
+    <label>Email:</label>
+
+    <input
+      type="email"
+      [(ngModel)]="email"
+      name="email"
+    >
+
+  </div>
+
+  <br>
+
+  <div>
+
+    <label>Contrasenya:</label>
+
+    <input
+      type="password"
+      [(ngModel)]="contrasenya"
+      name="contrasenya"
+    >
+
+  </div>
+
+  <br>
+
+  <button type="submit">
+
+    Iniciar sessió
+
+  </button>
+
+</form>
+
+<p *ngIf="error">
+
+  {{ error }}
+
+</p>

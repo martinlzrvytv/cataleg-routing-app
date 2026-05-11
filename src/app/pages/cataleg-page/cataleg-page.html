@@ -1,0 +1,16 @@
+<h1>Catàleg</h1>
+
+<cdk-virtual-scroll-viewport
+  itemSize="50"
+  style="height: 400px; border: 1px solid black;"
+>
+
+  <div *cdkVirtualFor="let element of elements">
+
+    <a [routerLink]="['/detall', element.id]">
+      {{ element.nom }}
+    </a>
+
+  </div>
+
+</cdk-virtual-scroll-viewport>
